@@ -28,7 +28,7 @@ Today, tomorrow, overdue and done tasks in one list, with time estimates and a d
 
 ### Projects
 
-See your projects as a board or a list, with status, priority, tags and due dates. Each project has a short Done when checklist of the steps that finish it.
+See your projects as a board or a list, with status, priority, tags and due dates. Each project has a short Done when checklist of the steps that finish it. You can edit any step, and the app remembers when you tick one off.
 
 - **✦ Break into tasks**: turns the open steps into daily tasks.
 - **✦ Project check**: an honest read on whether the project is on track and what to do next.
@@ -45,19 +45,21 @@ Write ideas down the moment they come, so they don't slip away. Come back to the
 
 Focus and break timers linked to a project and task, with optional background noise. Every session is logged.
 
+**Up next** suggests the task to work on next: one you haven't finished, then overdue and starred tasks, then the rest of today's list. Start it in one click. When a break ends, it's filled in for you, ready when you are.
+
 - **✦ Timesheet**: the AI turns your session log into a ready-to-send timesheet.
 
 ![Pomodoro](anna-screenshots/06-pomodoro.png)
 
 ### Calendar
 
-Your week at a glance: planned tasks, routines and logged focus sessions laid out by day and hour. Drag blocks to move them.
+Your week at a glance: planned tasks, routines and logged focus sessions laid out by day and hour. Click an empty time to add a task there, drag blocks to move them, and click a block to edit or delete it.
 
 ![Calendar](anna-screenshots/02-calendar.png)
 
 ### Weekly Report
 
-Focus time, sessions, daily activity and time per project or tag for any week, plus upcoming deadlines. The AI writes a short summary of the week with highlights and what to carry forward, and ✦ PDF Report saves it all as a PDF.
+Focus time, sessions, daily activity and time per project or tag for any week, plus upcoming deadlines. The AI writes a short summary of the week, including the Done when steps you reached, with highlights and what to carry forward, and ✦ PDF Report saves it all as a PDF.
 
 ![Weekly Report](anna-screenshots/07-report.png)
 
@@ -72,7 +74,7 @@ Chat about your work with AI that knows your projects, tasks and focus log: wrap
 
 ### Meeting Assistant
 
-Keep a checklist of questions, paste what others said or a screenshot of it for the AI to analyse, get help with what you want to say, and take notes as you go.
+Keep a checklist of questions you can edit or remove one by one, paste what others said or a screenshot of it for the AI to analyse, get help with what you want to say, and take notes as you go.
 
 ![Meeting Assistant](anna-screenshots/09-meeting.png)
 
